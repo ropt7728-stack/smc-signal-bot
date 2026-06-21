@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+.env
+*.pyc
+*.pyo
+.DS_Store
+signals.db
+charts/
+*.log
