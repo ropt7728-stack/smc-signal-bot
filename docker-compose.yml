@@ -1,0 +1,11 @@
+version: "3.8"
+services:
+  scanner:
+    build: .
+    container_name: smc_scanner
+    env_file:
+      - .env
+    volumes:
+      - ./charts:/app/charts
+      - ./signals.db:/app/signals.db
+    restart: unless-stopped
